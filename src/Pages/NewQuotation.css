@@ -1,0 +1,327 @@
+
+.new-quotation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Form cards */
+.form-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7EAF0;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 3px 12px rgba(16, 24, 40, 0.025);
+}
+
+/* Section headings */
+.form-section-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: 25px;
+}
+
+.form-section-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #E4F7FB;
+  color: #0891B2;
+  border-radius: 10px;
+}
+
+.form-section-heading h2,
+.quotation-summary h2 {
+  color: #172033;
+  font-size: 17px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.form-section-heading p {
+  color: #8992A2;
+  font-size: 12px;
+}
+
+/* Customer and date fields */
+.quotation-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.quotation-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  min-width: 0;
+  margin-bottom: 18px;
+}
+
+.quotation-field label {
+  color: #344054;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Input styling */
+.quotation-form-input {
+  width: 100%;
+  min-width: 0;
+  height: 45px;
+  padding: 0 12px;
+  background-color: #FFFFFF;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  color: #172033;
+  outline: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.quotation-form-input::placeholder {
+  color: #98A1B1;
+}
+
+.quotation-form-input:focus {
+  border-color: #0891B2;
+  box-shadow: 0 0 0 3px rgba(8, 145, 178, 0.08);
+}
+
+.quotation-form-input:disabled {
+  background-color: #F5F7FA;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.quotation-form-input option {
+  background-color: #FFFFFF;
+  color: #172033;
+}
+
+.field-hint {
+  color: #B7791F;
+  font-size: 12px;
+}
+
+/* Quotation items */
+.quotation-items-list {
+  width: 100%;
+}
+
+.quotation-item-header,
+.quotation-item-row {
+  display: grid;
+  grid-template-columns: minmax(180px, 2.2fr) minmax(80px, 0.7fr) minmax(110px, 1fr) minmax(120px, 1fr) 30px;
+  gap: 12px;
+  align-items: center;
+}
+
+.quotation-item-header {
+  padding: 15px 12px;
+  background-color: #F8FAFC;
+  border-top: 1px solid #E7EAF0;
+  border-bottom: 1px solid #E7EAF0;
+  border-radius: 6px;
+}
+
+.quotation-item-header span {
+  color: #8992A2;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+.quotation-item-row {
+  padding: 16px 12px;
+  border-bottom: 1px solid #E7EAF0;
+}
+
+.item-details-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.item-description {
+  height: 38px;
+}
+
+.item-amount {
+  color: #35B024;
+  font-size: 13px;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+/* Remove item */
+.remove-item-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 6px;
+  border: none;
+  border-radius: 6px;
+  background: transparent;
+  color: #D92D20;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.remove-item-button:hover {
+  background-color: #FEF3F2;
+}
+
+/* Add item */
+.add-item-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  color: #0891B2;
+  background-color: #E6F7FA;
+  border: 1px solid #C5EAF1;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.add-item-button:hover {
+  background-color: #D5F0F5;
+}
+
+/* Notes and summary layout */
+.quotation-bottom-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(280px, 0.8fr);
+  gap: 22px;
+  align-items: start;
+}
+
+.quotation-notes {
+  height: auto;
+  min-height: 125px;
+  padding: 12px;
+  resize: vertical;
+}
+
+.quotation-summary h2 {
+  margin-bottom: 22px;
+}
+
+/* Summary calculations */
+.summary-line,
+.summary-total {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 0;
+  border-bottom: 1px solid #E7EAF0;
+  font-size: 13px;
+}
+
+.summary-line span {
+  color: #667085;
+}
+
+.summary-line strong {
+  color: #344054;
+  font-weight: 600;
+}
+
+.summary-total {
+  margin-top: 5px;
+  border-bottom: none;
+}
+
+.summary-total span,
+.summary-total strong {
+  color: #35B024;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+/* Form actions */
+.quotation-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-bottom: 20px;
+}
+
+/* Success message */
+.quotation-success {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 17px 20px;
+  margin-bottom: 20px;
+  border: 1px solid #B7E5AC;
+  border-radius: 9px;
+  background-color: #EAF8E7;
+}
+
+.quotation-success p {
+  color: #27851C;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.quotation-success div {
+  display: flex;
+  gap: 10px;
+}
+
+/* Disabled buttons */
+.quotation-form-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive layout */
+@media (max-width: 850px) {
+  .quotation-item-header {
+    display: none;
+  }
+
+  .quotation-item-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .item-details-fields {
+    grid-column: 1 / -1;
+  }
+
+  .item-amount {
+    align-self: center;
+  }
+}
+
+@media (max-width: 650px) {
+  .quotation-form-grid,
+  .quotation-bottom-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+
+  .quotation-success {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .quotation-form-actions {
+    flex-wrap: wrap;
+  }
+}
+
